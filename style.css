@@ -1,0 +1,84 @@
+/* a minimalist set of CSS resets */
+
+/* default to border-box */
+html {
+    box-sizing: border-box;
+    font-size: 16px;
+  }
+  
+  *, *:before, *:after {
+    box-sizing: inherit;
+  }
+  
+  /* adjust typography defaults */
+  body {
+    margin-top: 5rem;
+    margin-right: 10rem;
+    margin-left: 10rem;
+    font-family: sans-serif;
+    line-height: 1.5;
+    background-color: #F5F5DC
+    
+  }
+  p, li {
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: #54473F;
+    font-size: 18pt;
+  }
+  
+  nav ul {
+    background-color: #E07B39;
+    border-style: solid;
+    border-color: #B6A28E;
+    border-width: 2px;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  
+  nav ul li {
+    list-style-type: none;
+    display: inline;
+    margin-right: 10px;
+    margin-left: 10px;
+    
+  }
+  
+  nav ul li a{
+    color: #FBFBFB;
+    text-decoration: none;
+  }
+  
+  h1,h2,h3{
+    font-family: "Rowdies", sans-serif;
+    font-weight: 120;
+    font-style: normal;
+    color: #3B3030;
+  }
+  
+  h1{
+    font-size: 36pt;
+  }
+  
+  .container {
+    margin: 20px auto;
+    padding: 60px;
+    
+  }
+  
+  .card {
+    background-color: #FDF7F4;
+    margin-bottom: 20px;
+    padding: 50px;
+    border-radius: 8px;
+  }
+  
+  
+  
+  /* images and videos max out at full width */
+  img,
+  video {
+    height: auto;
+    max-width: 100%;
+  }
